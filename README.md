@@ -27,6 +27,7 @@
 
 | 版本 | 渠道 | 附件 | 发布页 |
 | --- | --- | --- | --- |
+| `v0.1.1-beta.1` | 测试版 | carpet-ccu-addition-0.1.1-beta.1-mc1.21.11.jar | [下载](https://github.com/PeaFlower-9331/carpet-ccu-addition-releases/releases/tag/v0.1.1-beta.1) |
 | `v0.1.0` | 正式版 | carpet-ccu-addition-0.1.0-mc1.21.11.jar | [下载](https://github.com/PeaFlower-9331/carpet-ccu-addition-releases/releases/tag/v0.1.0) |
 | `v0.1.0-beta14` | 测试版 | carpet-ccu-addition-0.1.0-beta14-mc1.21.11.jar | [下载](https://github.com/PeaFlower-9331/carpet-ccu-addition-releases/releases/tag/v0.1.0-beta14) |
 | `v0.1.0-beta13` | 测试版 | carpet-ccu-addition-0.1.0-beta13-mc1.21.11.jar | [下载](https://github.com/PeaFlower-9331/carpet-ccu-addition-releases/releases/tag/v0.1.0-beta13) |
